@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Code Sprint Challenge</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 40px;
+    }
+    .box {
+      background: #1e293b;
+      padding: 25px;
+      border-radius: 12px;
+      max-width: 600px;
+      margin: auto;
+    }
+    h1 {
+      color: #38bdf8;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>🚀 Code Sprint Challenge</h1>
+    <p><b>Description:</b></p>
+    <p>
+      Code Sprint Challenge is a time-bound coding activity where students
+      quickly write and execute programs to solve given problems efficiently.
+    </p>
+
+    <p><b>Programming Languages:</b></p>
+    <p>Python | C | C++ | Java</p>
+
+    <p>⏱ Think fast. Code smart. Win the sprint!</p>
+  </div>
+</body>
+</html>
